@@ -52,6 +52,9 @@ body h2{
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0,0,0,1);
 }
+.button:active{
+    transform: scale(0.95);
+}
 #b1{
     background:radial-gradient(#cb7979,#dc3030,#a51a07);
 }
@@ -69,8 +72,4 @@ body h2{
     background-image: none;
     box-shadow: 0 3px 12px rgba(0,0,0,100);
     border-radius: 500%;
-}
-.clicking{
-    border:15px solid white;
-    transform:scale(0.95);
 }
