@@ -1,0 +1,76 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : 0;
+    font-family: "Montserrat" , sans-serif;
+    cursor: pointer;
+}
+body{
+    min-height: 100vh;
+    align-items: center;
+    padding : 20px;
+    background: radial-gradient(#108f5acf,#0f8444,#033219);
+}
+body h1{
+    color : white;
+    margin:30px auto;
+    text-align: center;
+    font-weight: 800;
+    font-size: 30px;
+}
+body h2{
+    color:white;
+    margin: 20px auto;
+    text-align: center;
+    font-weight: 400;
+}
+.button-container{
+    
+    margin:30px auto;
+    height:auto;
+    width:80%;
+    padding : 20px;
+    align-items: center;
+    
+}
+.line{
+    margin:12px auto;
+    display: flex;
+    justify-content: center;
+}
+
+.button{
+    padding:5px;
+    height : 120px;
+    width : 120px;
+    margin : 12px;
+    border : 5px solid black;
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+.button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,1);
+}
+#b1{
+    background:radial-gradient(#cb7979,#dc3030,#a51a07);
+}
+#b2{
+    background:radial-gradient(#68cb6c,#1a9a3a,#025015);
+}
+#b3{
+    background: radial-gradient(#5f70c8,#142da8,#051569);
+}
+#b4{
+    background: radial-gradient(#dfca85,#c59c18,#8c6d09);
+}
+.flash{  
+    background: radial-gradient(#fff);
+    background-image: none;
+    box-shadow: 0 3px 12px rgba(0,0,0,100);
+    border-radius: 500%;
+}
+.clicking{
+    border:15px solid white;
+    transform:scale(0.95);
+}
